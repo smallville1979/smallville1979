@@ -1,16 +1,33 @@
-## Hi there 👋
+# Hey, I'm Tom 👋
 
-<!--
-**smallville1979/smallville1979** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build free resource sites for people struggling with money, benefits, and bills in the UK.
 
-Here are some ideas to get you started:
+All my sites are completely free — no ads, no paywalls.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🇬🇧 Free UK Resources
+
+| Site | What It Does |
+|------|-------------|
+| [Benefits Survival Guide](https://smallville1979.github.io/benefits-guide/) | Benefits, food banks, energy tricks, housing rights |
+| [UK Scam Watch](https://smallville1979.github.io/ukscamwatch/) | Scams targeting broke Britain — named and exposed |
+| [UK Jobs Guide](https://smallville1979.github.io/uk-jobs-guide/) | WFH jobs, free courses, CV help |
+| [Cut Your Bills](https://smallville1979.github.io/social-tariffs/) | Social tariffs for energy, broadband & mobile |
+| [Referrals & Free Money](https://smallville1979.github.io/referrals/) | Free cash from bank switches & referral bonuses |
+| [Side Hustles](https://smallville1979.github.io/side-hustles/) | Legitimate ways to earn extra from home |
+| [Break the Cycle](https://smallville1979.github.io/break-the-cycle/) | Stop being broke — practical steps |
+
+---
+
+## ☕ Support the Work
+
+All these sites are free and always will be. If one of them helped you — or someone you sent it to — a small Ko-fi tip keeps them running.
+
+[![Buy Me a Coffee](https://img.shields.io/badge/Ko--fi-Buy%20Tom%20a%20Coffee-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/tomgallagher)
+
+No pressure. Totally optional. But genuinely appreciated. ❤️
+
+---
+
+*Built in Newcastle with ❤️ for everyone going through a hard time.*
